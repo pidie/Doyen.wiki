@@ -3,7 +3,7 @@
 ## Overview
 Spawn Points can be placed in the world to randomly spawn in a number of an item. They include gizmos helpful to level designers, showing the area of effect, whether the spawner is selected in the hierarchy, and what item is going to be spawned. Spawn points instantiate nodes, which when enabled, will produce one item. The player will interact with these nodes directly instead of with the items.
 
-Each Spawn Point [creates a sphere](https://docs.unity3d.com/ScriptReference/Random-insideUnitSphere.html) determined by `transform.localScale.x` and will produce nodes on a 1:1 based on this value. The amount can be modified by adjusting the *density* field, which by default is set to `Average`. The values are:
+Each Spawn Point [creates a sphere](https://docs.unity3d.com/ScriptReference/Random-insideUnitSphere.html), the size being determined by `transform.localScale.x` and will produce nodes on a 1:1 based on this value. The amount can be modified by adjusting the *density* field, which by default is set to `Average`. The values are:
 
 | Density Label | Multiplier |
 | ------------- |:----------:|
