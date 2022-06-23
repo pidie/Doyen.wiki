@@ -1,2 +1,2 @@
 Commonly Used Objects:
-- [[Spawn Point]]
+- [[Spawner]]
