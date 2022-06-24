@@ -3,7 +3,7 @@ With a variety of sounds coming from a potential variety of places, audio is som
 
 For this section, I'm going to assume you understand the basics of how audio works in Unity. If you don't, I recommend looking into how the [`AudioSource`](https://docs.unity3d.com/ScriptReference/AudioSource.html), [`AudioListener`](https://docs.unity3d.com/ScriptReference/AudioListener.html), and [`AudioClip`](https://docs.unity3d.com/ScriptReference/AudioClip.html) components work before continuing. [Here](https://www.youtube.com/watch?v=_UI3HS_H-Xc) is a nice tutorial to get you started!
 
-**Please bear in mind: Only _32_ sounds can be active at the same time!**
+**Please bear in mind: No more than _32_ sounds can be active at the same time!**
 
 ## Mixer
 The most important piece to understand first is the Mixer. It's been organized into a series of sub-channels (or "groups" as Unity likes to call them) that allow us to control every aspect of the environment from a development and end-user approach.
